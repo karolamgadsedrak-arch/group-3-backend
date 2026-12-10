@@ -1,0 +1,6 @@
+obj_dir/
+obj_*/
+__pycache__/
+*.pyc
+core
+core.*

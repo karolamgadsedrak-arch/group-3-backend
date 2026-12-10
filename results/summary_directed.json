@@ -1,0 +1,11 @@
+{
+  "tool": "Verilator 5.052 2026-09-05 rev conda-forge build",
+  "runs": [
+    {
+      "suite": "directed",
+      "passed": true,
+      "log": "directed.log"
+    }
+  ],
+  "scope": "Backend with FE, LSU and accelerator models; not full-system or FPGA validation."
+}

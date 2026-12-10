@@ -1,0 +1,14 @@
+[directed] ALU and branch vectors passed
+[directed] dispatch, RAW, forwarding and retirement passed
+[directed] LSU stall, variable latency and ALU contention passed
+[directed] IQ full, prefix acceptance and flush passed
+[directed] six-result arbitration and stale-result validation passed
+[directed] misprediction and correct-prediction recovery passed
+[directed] full-flush gating and retirement-driven CSR commit passed
+[directed] CSR suppression, sticky error and repeated jobs passed
+[directed] stale LSU response after exact-identity reuse passed
+DIRECTED TESTS PASSED: 104 checks
+- tb/tb_backend_directed.sv:314: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 2us; walltime 0.002 s; speed 1.159 ms/s
+- Verilator: cpu 0.002 s on 1 threads; allocated 2 MB

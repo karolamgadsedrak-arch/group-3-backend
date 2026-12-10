@@ -1,0 +1,11 @@
+[tb] N_INSTR = 10000
+[tb] random phase done at cycle 19273
+[tb] ---- final checks ----
+[tb] cycles=19306 retired=10002 IPC=0.51
+[tb] completions=10177 resolves=2346 mispredicts=675 killed=1286
+[tb] lsu_ops=1709 csr_ops=491 max_iq_occupancy=14
+[tb] TEST PASSED
+- tb/tb_backend.sv:978: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 193us; walltime 0.037 s; speed 5.164 ms/s
+- Verilator: cpu 0.037 s on 1 threads; allocated 2 MB

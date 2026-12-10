@@ -1,0 +1,27 @@
+{
+  "course_repository": "https://github.com/nader-sehat/UCLA-ECE-180DA-DW-2026",
+  "course_commit": "eb7a00383a64e4057426ba8b511319bb684b2ed3",
+  "common_files_unchanged": {
+    "common/accelerator_pkg.sv": {
+      "sha256": "e06bf2087a71c53387156f834ea843c944e084bce440a676336cf7ef97ca6699",
+      "git_blob_sha1": "4ea7cf0fdd04051ebd526ba48bf197d7e2b0eaa1"
+    },
+    "common/backend_memory_if.sv": {
+      "sha256": "69062d80673e66eb0c91a91aef6d555b64ce96237f143e395ef448b83052dea2",
+      "git_blob_sha1": "54b02d77d10ecf4655c62d5f555b37379818f353"
+    },
+    "common/csr_accelerator_if.sv": {
+      "sha256": "61ff6d1879dedf3866be17c0682fd14c7b1f544ed2213c2b8288f1db70342cc5",
+      "git_blob_sha1": "4e7b03349c27030fdd22b653f5468aca9969e752"
+    },
+    "common/frontend_backend_if.sv": {
+      "sha256": "fa9e5ca6608eca35920225a37b25a6cbe3fb3e6530c57029493869d6d31a5278",
+      "git_blob_sha1": "4c905f0a15407636bca7cabd9da6f551b78e5ab2"
+    },
+    "common/rv32_ooo_pkg.sv": {
+      "sha256": "041e6a43053c1080851375f866a7931e7115eed620d2c77c690496dc81e3cb96",
+      "git_blob_sha1": "6c6e084a34ee35cc6b8096da05d4eb3cd5bf21d8"
+    }
+  },
+  "scope": "Backend subsystem; shared contracts are unchanged."
+}

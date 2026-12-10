@@ -1,0 +1,46 @@
+{
+  "tool": "Verilator 5.052 2026-09-05 rev conda-forge build",
+  "runs": [
+    {
+      "suite": "directed",
+      "passed": true,
+      "log": "directed.log"
+    },
+    {
+      "suite": "random",
+      "seed": 1,
+      "requested_instructions": 10000,
+      "passed": true,
+      "log": "random_seed_1.log"
+    },
+    {
+      "suite": "random",
+      "seed": 2,
+      "requested_instructions": 10000,
+      "passed": true,
+      "log": "random_seed_2.log"
+    },
+    {
+      "suite": "random",
+      "seed": 3,
+      "requested_instructions": 10000,
+      "passed": true,
+      "log": "random_seed_3.log"
+    },
+    {
+      "suite": "random",
+      "seed": 4,
+      "requested_instructions": 10000,
+      "passed": true,
+      "log": "random_seed_4.log"
+    },
+    {
+      "suite": "random",
+      "seed": 5,
+      "requested_instructions": 10000,
+      "passed": true,
+      "log": "random_seed_5.log"
+    }
+  ],
+  "scope": "Backend with FE, LSU and accelerator models; not full-system or FPGA validation."
+}
